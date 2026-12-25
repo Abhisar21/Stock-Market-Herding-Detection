@@ -1,0 +1,25 @@
+{
+  "generated_at_utc": "2026-12-24T17:20:44.617288+00:00",
+  "methodology": {
+    "correlation_method": "Pearson correlation on daily simple returns",
+    "rolling_window_days": 60,
+    "snapshot_step_days": 5,
+    "edge_threshold_abs_corr": 0.5,
+    "visualization_top_nodes": 25,
+    "eligibility_rule": "Stocks with complete (60/60) finite returns and non-zero variance in window; no forward-filling.",
+    "disclaimer": "Return correlation networks measure co-movement between stock returns. They do NOT prove investor herding, causation, or ownership relationships."
+  },
+  "coverage": {
+    "total_snapshots": 1329,
+    "date_min": "2000-03-29",
+    "date_max": "2026-08-21",
+    "min_eligible_nodes": 343,
+    "max_eligible_nodes": 500,
+    "min_edges": 337,
+    "max_edges": 104945,
+    "mean_density": 0.18122407623059875,
+    "mean_abs_corr": 0.31105942040914775,
+    "mean_largest_component_pct": 91.59209849309251,
+    "total_symbol_window_exclusions": 86339
+  }
+}

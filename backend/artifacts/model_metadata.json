@@ -1,0 +1,71 @@
+{
+  "generated_at_utc": "2026-12-19T05:21:29.210527+00:00",
+  "module": "Module 2 \u2014 Feature Engineering and ML Regime Detection",
+  "disclaimer": "Dispersion regimes (Low, Moderate, High Dispersion) describe cross-sectional return dispersion conditions only and are NOT herding labels. Herding evidence is tested separately via the Chang, Cheng & Khorana (2000) CSAD regression.",
+  "feature_columns": [
+    "csad",
+    "cssd",
+    "abs_market_return",
+    "sq_market_return",
+    "rolling_vol_20d",
+    "rolling_csad_20d",
+    "rolling_cssd_20d",
+    "sector_csad_mean",
+    "sector_csad_std",
+    "sector_csad_max",
+    "sector_cssd_mean"
+  ],
+  "feature_definitions": {
+    "csad": "Daily Cross-Sectional Absolute Deviation across available S&P 500 stocks.",
+    "cssd": "Daily Cross-Sectional Standard Deviation across available S&P 500 stocks.",
+    "abs_market_return": "Absolute value of the equal-weighted daily market return |Rm(t)|.",
+    "sq_market_return": "Squared equal-weighted daily market return Rm(t)^2.",
+    "rolling_vol_20d": "Causal 20-trading-day rolling sample standard deviation of Rm(t) (min_periods=20).",
+    "rolling_csad_20d": "Causal 20-trading-day rolling mean of CSAD(t) (min_periods=20).",
+    "rolling_cssd_20d": "Causal 20-trading-day rolling mean of CSSD(t) (min_periods=20).",
+    "sector_csad_mean": "Equal-weighted mean of daily sector CSAD across the 11 GICS sectors on date t.",
+    "sector_csad_std": "Cross-sector sample standard deviation of daily sector CSAD on date t.",
+    "sector_csad_max": "Maximum daily sector CSAD observed across the 11 GICS sectors on date t.",
+    "sector_cssd_mean": "Equal-weighted mean of daily sector CSSD across the 11 GICS sectors on date t."
+  },
+  "feature_stats": {
+    "raw_merged_rows": 6698,
+    "dropped_warmup_or_invalid_rows": 19,
+    "valid_feature_rows": 6679,
+    "feature_date_min": "2000-02-01",
+    "feature_date_max": "2026-08-21",
+    "rolling_window": 20
+  },
+  "clustering_config": {
+    "n_clusters": 3,
+    "train_split_ratio": 0.8,
+    "random_state": 42,
+    "scaler": "StandardScaler (fit on training split only)",
+    "models": {
+      "kmeans": "KMeans(n_clusters=3, n_init=20, random_state=42)",
+      "gmm": "GaussianMixture(n_components=3, covariance_type='full', n_init=10, random_state=42)"
+    }
+  },
+  "split_info": {
+    "train_ratio": 0.8,
+    "train_rows": 5343,
+    "train_date_min": "2000-02-01",
+    "train_date_max": "2021-04-27",
+    "test_rows": 1336,
+    "test_date_min": "2021-04-28",
+    "test_date_max": "2026-08-21"
+  },
+  "rolling_herding_summary": {
+    "window_days": 252,
+    "cov_type": "HAC",
+    "hac_maxlags": 4,
+    "lag_selection_rule": "Stock-Watson plug-in rule: floor(4 * (T / 100)^(2/9))",
+    "significance_level": 0.05,
+    "total_windows": 6447,
+    "windows_with_negative_gamma2": 1128,
+    "windows_with_herding_evidence": 28,
+    "herding_evidence_pct": 0.43431053203040176,
+    "date_min": "2001-01-02",
+    "date_max": "2026-08-21"
+  }
+}

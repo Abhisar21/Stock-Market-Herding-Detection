@@ -1,0 +1,35 @@
+{
+  "generated_at_utc": "2026-12-19T05:10:23.599523+00:00",
+  "source_quality": {
+    "raw_rows": 2931639,
+    "valid_rows_after_cleaning": 2931639,
+    "dropped_invalid_date_rows": 0,
+    "dropped_invalid_symbol_rows": 0,
+    "dropped_invalid_close_rows": 0,
+    "deduplicated_symbol_date_rows": 0,
+    "zero_volume_rows_retained": 6492,
+    "unique_symbols": 502,
+    "unique_dates": 6699,
+    "date_min": "2000-01-03",
+    "date_max": "2026-08-21"
+  },
+  "company_metadata": {
+    "total_company_symbols": 503,
+    "matched_stock_symbols": 502,
+    "symbols_in_companies_missing_from_stocks": [
+      "VZ"
+    ],
+    "symbols_in_stocks_missing_from_companies": [],
+    "unique_sectors": 11
+  },
+  "processed_outputs": {
+    "daily_stock_returns_rows": 2931137,
+    "expected_initial_nan_returns_excluded": 502,
+    "daily_market_metrics_rows": 6698,
+    "market_date_min": "2000-01-04",
+    "market_date_max": "2026-08-21",
+    "min_stocks_per_date": 343,
+    "max_stocks_per_date": 502,
+    "sector_dispersion_rows": 73678
+  }
+}

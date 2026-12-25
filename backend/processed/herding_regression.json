@@ -1,0 +1,43 @@
+{
+  "specification": "CSAD(t) = alpha + gamma1 * |Rm(t)| + gamma2 * Rm(t)^2 + error(t)",
+  "reference": "Chang, Cheng, and Khorana (2000)",
+  "cov_type": "HC3",
+  "significance_level": 0.05,
+  "n_observations": 6698,
+  "date_min": "2000-01-04",
+  "date_max": "2026-08-21",
+  "r_squared": 0.30892122308032544,
+  "adj_r_squared": 0.30871477684375503,
+  "f_statistic": 641.2316915347877,
+  "f_pvalue": 1.6128277730526112e-255,
+  "coefficients": {
+    "alpha": {
+      "estimate": 0.009780397562609707,
+      "std_error": 0.00010061246251969757,
+      "t_statistic": 97.20860932804356,
+      "p_value": 0.0,
+      "ci_95_lower": 0.009583200759675213,
+      "ci_95_upper": 0.0099775943655442
+    },
+    "gamma1": {
+      "estimate": 0.30079632528941896,
+      "std_error": 0.016852275484720486,
+      "t_statistic": 17.84900357000116,
+      "p_value": 2.942394607009813e-71,
+      "ci_95_lower": 0.26776647228181955,
+      "ci_95_upper": 0.3338261782970184
+    },
+    "gamma2": {
+      "estimate": 0.6287384525504105,
+      "std_error": 0.3530022191981546,
+      "t_statistic": 1.7811175634492933,
+      "p_value": 0.07489324706489507,
+      "ci_95_lower": -0.0631331835406862,
+      "ci_95_upper": 1.3206100886415073
+    }
+  },
+  "gamma2_is_negative": false,
+  "gamma2_is_statistically_significant": false,
+  "herding_evidence": false,
+  "interpretation": "gamma2 is non-negative (0.628738, p = 7.4893e-02, HC3 SE); therefore, there is no statistical evidence of herding under the CSAD model."
+}

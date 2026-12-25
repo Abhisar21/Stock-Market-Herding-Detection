@@ -1,0 +1,47 @@
+{
+  "generated_at_utc": "2026-12-24T17:53:35.942962+00:00",
+  "model_explained": "GaussianMixture (n_components=3, covariance_type='full') with StandardScaler",
+  "component_to_regime_mapping": {
+    "0": "Low Dispersion",
+    "2": "Moderate Dispersion",
+    "1": "High Dispersion"
+  },
+  "shap_settings": {
+    "shap_version": "0.54.1",
+    "explainer": "KernelExplainer",
+    "nsamples": 2048,
+    "random_state": 42
+  },
+  "sampling": {
+    "background_split": "train",
+    "background_sample_size": 90,
+    "explained_split": "test",
+    "explained_observations": 121,
+    "explained_date_min": "2021-05-12",
+    "explained_date_max": "2026-08-21",
+    "explained_regime_counts": {
+      "Low Dispersion": 40,
+      "Moderate Dispersion": 40,
+      "High Dispersion": 41
+    }
+  },
+  "feature_columns": [
+    "csad",
+    "cssd",
+    "abs_market_return",
+    "sq_market_return",
+    "rolling_vol_20d",
+    "rolling_csad_20d",
+    "rolling_cssd_20d",
+    "sector_csad_mean",
+    "sector_csad_std",
+    "sector_csad_max",
+    "sector_cssd_mean"
+  ],
+  "validation": {
+    "max_probability_sum_error": 1.3322676295501878e-15,
+    "max_reconstruction_error": 2.220446049250313e-16,
+    "mean_reconstruction_error": 4.820339478466044e-17
+  },
+  "disclaimer": "SHAP attributions explain how features influenced the GMM's predicted dispersion-regime probabilities. They do NOT identify causes of investor herding or causal market drivers."
+}

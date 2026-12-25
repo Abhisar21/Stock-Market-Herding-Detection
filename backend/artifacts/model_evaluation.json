@@ -1,0 +1,166 @@
+{
+  "split": {
+    "train_ratio": 0.8,
+    "train_rows": 5343,
+    "train_date_min": "2000-02-01",
+    "train_date_max": "2021-04-27",
+    "test_rows": 1336,
+    "test_date_min": "2021-04-28",
+    "test_date_max": "2026-08-21"
+  },
+  "metric_definitions": {
+    "silhouette_score": "Mean intra-cluster vs nearest-cluster distance in [-1, 1]; higher indicates tighter, better-separated clusters.",
+    "calinski_harabasz_score": "Ratio of between-cluster to within-cluster dispersion; higher indicates denser, better-separated clusters.",
+    "davies_bouldin_score": "Average similarity ratio of each cluster with its most similar cluster; lower indicates better separation."
+  },
+  "kmeans": {
+    "label_mapping": {
+      "0": "Low Dispersion",
+      "1": "Moderate Dispersion",
+      "2": "High Dispersion"
+    },
+    "train": {
+      "n_observations": 5343,
+      "internal_metrics": {
+        "silhouette_score": 0.5725501809517418,
+        "calinski_harabasz_score": 4340.523651822276,
+        "davies_bouldin_score": 0.9651118145254157
+      },
+      "cluster_profiles": {
+        "Low Dispersion": {
+          "cluster_id": 0,
+          "count": 4243,
+          "share_pct": 79.41231517873854,
+          "mean_csad": 0.01000749894287206,
+          "mean_cssd": 0.01501670028705392,
+          "mean_abs_market_return": 0.006680264801425909
+        },
+        "Moderate Dispersion": {
+          "cluster_id": 1,
+          "count": 962,
+          "share_pct": 18.004866180048662,
+          "mean_csad": 0.020057107031780524,
+          "mean_cssd": 0.029998196638685824,
+          "mean_abs_market_return": 0.011965138816166584
+        },
+        "High Dispersion": {
+          "cluster_id": 2,
+          "count": 138,
+          "share_pct": 2.582818641212802,
+          "mean_csad": 0.03348768314133292,
+          "mean_cssd": 0.047937842003758994,
+          "mean_abs_market_return": 0.04435931467330723
+        }
+      }
+    },
+    "test": {
+      "n_observations": 1336,
+      "internal_metrics": {
+        "silhouette_score": 0.4831351565825361,
+        "calinski_harabasz_score": 442.58605309089796,
+        "davies_bouldin_score": 0.8635036155926207
+      },
+      "cluster_profiles": {
+        "Low Dispersion": {
+          "cluster_id": 0,
+          "count": 1162,
+          "share_pct": 86.97604790419162,
+          "mean_csad": 0.011187063053644444,
+          "mean_cssd": 0.01669855668773858,
+          "mean_abs_market_return": 0.007023827756711102
+        },
+        "Moderate Dispersion": {
+          "cluster_id": 1,
+          "count": 170,
+          "share_pct": 12.724550898203594,
+          "mean_csad": 0.018355486800936554,
+          "mean_cssd": 0.02828925175225067,
+          "mean_abs_market_return": 0.009887862460988635
+        },
+        "High Dispersion": {
+          "cluster_id": 2,
+          "count": 4,
+          "share_pct": 0.29940119760479045,
+          "mean_csad": 0.03320513981743487,
+          "mean_cssd": 0.04299907312209018,
+          "mean_abs_market_return": 0.06391735117141817
+        }
+      }
+    }
+  },
+  "gmm": {
+    "label_mapping": {
+      "0": "Low Dispersion",
+      "2": "Moderate Dispersion",
+      "1": "High Dispersion"
+    },
+    "train": {
+      "n_observations": 5343,
+      "internal_metrics": {
+        "silhouette_score": 0.1889024260160412,
+        "calinski_harabasz_score": 1751.8558506992892,
+        "davies_bouldin_score": 1.4959026457636604
+      },
+      "cluster_profiles": {
+        "Low Dispersion": {
+          "cluster_id": 0,
+          "count": 2538,
+          "share_pct": 47.50140370578327,
+          "mean_csad": 0.009159113359981366,
+          "mean_cssd": 0.013770043937077557,
+          "mean_abs_market_return": 0.003177428234489336
+        },
+        "High Dispersion": {
+          "cluster_id": 1,
+          "count": 623,
+          "share_pct": 11.660116039678083,
+          "mean_csad": 0.021910217200810763,
+          "mean_cssd": 0.032675919071877585,
+          "mean_abs_market_return": 0.024720527400171603
+        },
+        "Moderate Dispersion": {
+          "cluster_id": 2,
+          "count": 2182,
+          "share_pct": 40.83848025453865,
+          "mean_csad": 0.013511530810698965,
+          "mean_cssd": 0.020111859572328927,
+          "mean_abs_market_return": 0.010316778684270366
+        }
+      }
+    },
+    "test": {
+      "n_observations": 1336,
+      "internal_metrics": {
+        "silhouette_score": 0.1340368066944547,
+        "calinski_harabasz_score": 240.14680799733853,
+        "davies_bouldin_score": 2.0321460694058993
+      },
+      "cluster_profiles": {
+        "Low Dispersion": {
+          "cluster_id": 0,
+          "count": 575,
+          "share_pct": 43.038922155688624,
+          "mean_csad": 0.010241210699590187,
+          "mean_cssd": 0.01520731773940179,
+          "mean_abs_market_return": 0.0031794575622727398
+        },
+        "High Dispersion": {
+          "cluster_id": 1,
+          "count": 118,
+          "share_pct": 8.832335329341317,
+          "mean_csad": 0.016921898472032924,
+          "mean_cssd": 0.027096535189552615,
+          "mean_abs_market_return": 0.016782100154393517
+        },
+        "Moderate Dispersion": {
+          "cluster_id": 2,
+          "count": 643,
+          "share_pct": 48.12874251497006,
+          "mean_csad": 0.013012660049454982,
+          "mean_cssd": 0.019351933295489843,
+          "mean_abs_market_return": 0.009781987495842581
+        }
+      }
+    }
+  }
+}

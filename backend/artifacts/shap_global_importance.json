@@ -1,0 +1,265 @@
+{
+  "overall": [
+    {
+      "feature": "abs_market_return",
+      "definition": "Absolute value of the equal-weighted daily market return |Rm(t)|.",
+      "mean_abs_shap": 0.057465,
+      "low_dispersion_importance": 0.056958,
+      "moderate_dispersion_importance": 0.066904,
+      "high_dispersion_importance": 0.048535
+    },
+    {
+      "feature": "sq_market_return",
+      "definition": "Squared equal-weighted daily market return Rm(t)^2.",
+      "mean_abs_shap": 0.054003,
+      "low_dispersion_importance": 0.055761,
+      "moderate_dispersion_importance": 0.057203,
+      "high_dispersion_importance": 0.049044
+    },
+    {
+      "feature": "cssd",
+      "definition": "Daily Cross-Sectional Standard Deviation across available S&P 500 stocks.",
+      "mean_abs_shap": 0.046488,
+      "low_dispersion_importance": 0.043828,
+      "moderate_dispersion_importance": 0.044668,
+      "high_dispersion_importance": 0.050969
+    },
+    {
+      "feature": "sector_csad_mean",
+      "definition": "Equal-weighted mean of daily sector CSAD across the 11 GICS sectors on date t.",
+      "mean_abs_shap": 0.043892,
+      "low_dispersion_importance": 0.043223,
+      "moderate_dispersion_importance": 0.042284,
+      "high_dispersion_importance": 0.046169
+    },
+    {
+      "feature": "sector_cssd_mean",
+      "definition": "Equal-weighted mean of daily sector CSSD across the 11 GICS sectors on date t.",
+      "mean_abs_shap": 0.042841,
+      "low_dispersion_importance": 0.043146,
+      "moderate_dispersion_importance": 0.040903,
+      "high_dispersion_importance": 0.044475
+    },
+    {
+      "feature": "csad",
+      "definition": "Daily Cross-Sectional Absolute Deviation across available S&P 500 stocks.",
+      "mean_abs_shap": 0.040994,
+      "low_dispersion_importance": 0.04215,
+      "moderate_dispersion_importance": 0.039496,
+      "high_dispersion_importance": 0.041337
+    },
+    {
+      "feature": "sector_csad_max",
+      "definition": "Maximum daily sector CSAD observed across the 11 GICS sectors on date t.",
+      "mean_abs_shap": 0.033336,
+      "low_dispersion_importance": 0.035203,
+      "moderate_dispersion_importance": 0.032085,
+      "high_dispersion_importance": 0.032719
+    },
+    {
+      "feature": "rolling_csad_20d",
+      "definition": "Causal 20-trading-day rolling mean of CSAD(t) (min_periods=20).",
+      "mean_abs_shap": 0.032809,
+      "low_dispersion_importance": 0.03266,
+      "moderate_dispersion_importance": 0.032001,
+      "high_dispersion_importance": 0.033768
+    },
+    {
+      "feature": "rolling_cssd_20d",
+      "definition": "Causal 20-trading-day rolling mean of CSSD(t) (min_periods=20).",
+      "mean_abs_shap": 0.03251,
+      "low_dispersion_importance": 0.029437,
+      "moderate_dispersion_importance": 0.033294,
+      "high_dispersion_importance": 0.034799
+    },
+    {
+      "feature": "sector_csad_std",
+      "definition": "Cross-sector sample standard deviation of daily sector CSAD on date t.",
+      "mean_abs_shap": 0.027214,
+      "low_dispersion_importance": 0.029234,
+      "moderate_dispersion_importance": 0.025774,
+      "high_dispersion_importance": 0.026633
+    },
+    {
+      "feature": "rolling_vol_20d",
+      "definition": "Causal 20-trading-day rolling sample standard deviation of Rm(t) (min_periods=20).",
+      "mean_abs_shap": 0.011008,
+      "low_dispersion_importance": 0.004689,
+      "moderate_dispersion_importance": 0.010835,
+      "high_dispersion_importance": 0.017499
+    }
+  ],
+  "by_regime": {
+    "Low Dispersion": [
+      {
+        "feature": "abs_market_return",
+        "definition": "Absolute value of the equal-weighted daily market return |Rm(t)|.",
+        "mean_abs_shap": 0.056958
+      },
+      {
+        "feature": "sq_market_return",
+        "definition": "Squared equal-weighted daily market return Rm(t)^2.",
+        "mean_abs_shap": 0.055761
+      },
+      {
+        "feature": "cssd",
+        "definition": "Daily Cross-Sectional Standard Deviation across available S&P 500 stocks.",
+        "mean_abs_shap": 0.043828
+      },
+      {
+        "feature": "sector_csad_mean",
+        "definition": "Equal-weighted mean of daily sector CSAD across the 11 GICS sectors on date t.",
+        "mean_abs_shap": 0.043223
+      },
+      {
+        "feature": "sector_cssd_mean",
+        "definition": "Equal-weighted mean of daily sector CSSD across the 11 GICS sectors on date t.",
+        "mean_abs_shap": 0.043146
+      },
+      {
+        "feature": "csad",
+        "definition": "Daily Cross-Sectional Absolute Deviation across available S&P 500 stocks.",
+        "mean_abs_shap": 0.04215
+      },
+      {
+        "feature": "sector_csad_max",
+        "definition": "Maximum daily sector CSAD observed across the 11 GICS sectors on date t.",
+        "mean_abs_shap": 0.035203
+      },
+      {
+        "feature": "rolling_csad_20d",
+        "definition": "Causal 20-trading-day rolling mean of CSAD(t) (min_periods=20).",
+        "mean_abs_shap": 0.03266
+      },
+      {
+        "feature": "rolling_cssd_20d",
+        "definition": "Causal 20-trading-day rolling mean of CSSD(t) (min_periods=20).",
+        "mean_abs_shap": 0.029437
+      },
+      {
+        "feature": "sector_csad_std",
+        "definition": "Cross-sector sample standard deviation of daily sector CSAD on date t.",
+        "mean_abs_shap": 0.029234
+      },
+      {
+        "feature": "rolling_vol_20d",
+        "definition": "Causal 20-trading-day rolling sample standard deviation of Rm(t) (min_periods=20).",
+        "mean_abs_shap": 0.004689
+      }
+    ],
+    "Moderate Dispersion": [
+      {
+        "feature": "abs_market_return",
+        "definition": "Absolute value of the equal-weighted daily market return |Rm(t)|.",
+        "mean_abs_shap": 0.066904
+      },
+      {
+        "feature": "sq_market_return",
+        "definition": "Squared equal-weighted daily market return Rm(t)^2.",
+        "mean_abs_shap": 0.057203
+      },
+      {
+        "feature": "cssd",
+        "definition": "Daily Cross-Sectional Standard Deviation across available S&P 500 stocks.",
+        "mean_abs_shap": 0.044668
+      },
+      {
+        "feature": "sector_csad_mean",
+        "definition": "Equal-weighted mean of daily sector CSAD across the 11 GICS sectors on date t.",
+        "mean_abs_shap": 0.042284
+      },
+      {
+        "feature": "sector_cssd_mean",
+        "definition": "Equal-weighted mean of daily sector CSSD across the 11 GICS sectors on date t.",
+        "mean_abs_shap": 0.040903
+      },
+      {
+        "feature": "csad",
+        "definition": "Daily Cross-Sectional Absolute Deviation across available S&P 500 stocks.",
+        "mean_abs_shap": 0.039496
+      },
+      {
+        "feature": "rolling_cssd_20d",
+        "definition": "Causal 20-trading-day rolling mean of CSSD(t) (min_periods=20).",
+        "mean_abs_shap": 0.033294
+      },
+      {
+        "feature": "sector_csad_max",
+        "definition": "Maximum daily sector CSAD observed across the 11 GICS sectors on date t.",
+        "mean_abs_shap": 0.032085
+      },
+      {
+        "feature": "rolling_csad_20d",
+        "definition": "Causal 20-trading-day rolling mean of CSAD(t) (min_periods=20).",
+        "mean_abs_shap": 0.032001
+      },
+      {
+        "feature": "sector_csad_std",
+        "definition": "Cross-sector sample standard deviation of daily sector CSAD on date t.",
+        "mean_abs_shap": 0.025774
+      },
+      {
+        "feature": "rolling_vol_20d",
+        "definition": "Causal 20-trading-day rolling sample standard deviation of Rm(t) (min_periods=20).",
+        "mean_abs_shap": 0.010835
+      }
+    ],
+    "High Dispersion": [
+      {
+        "feature": "cssd",
+        "definition": "Daily Cross-Sectional Standard Deviation across available S&P 500 stocks.",
+        "mean_abs_shap": 0.050969
+      },
+      {
+        "feature": "sq_market_return",
+        "definition": "Squared equal-weighted daily market return Rm(t)^2.",
+        "mean_abs_shap": 0.049044
+      },
+      {
+        "feature": "abs_market_return",
+        "definition": "Absolute value of the equal-weighted daily market return |Rm(t)|.",
+        "mean_abs_shap": 0.048535
+      },
+      {
+        "feature": "sector_csad_mean",
+        "definition": "Equal-weighted mean of daily sector CSAD across the 11 GICS sectors on date t.",
+        "mean_abs_shap": 0.046169
+      },
+      {
+        "feature": "sector_cssd_mean",
+        "definition": "Equal-weighted mean of daily sector CSSD across the 11 GICS sectors on date t.",
+        "mean_abs_shap": 0.044475
+      },
+      {
+        "feature": "csad",
+        "definition": "Daily Cross-Sectional Absolute Deviation across available S&P 500 stocks.",
+        "mean_abs_shap": 0.041337
+      },
+      {
+        "feature": "rolling_cssd_20d",
+        "definition": "Causal 20-trading-day rolling mean of CSSD(t) (min_periods=20).",
+        "mean_abs_shap": 0.034799
+      },
+      {
+        "feature": "rolling_csad_20d",
+        "definition": "Causal 20-trading-day rolling mean of CSAD(t) (min_periods=20).",
+        "mean_abs_shap": 0.033768
+      },
+      {
+        "feature": "sector_csad_max",
+        "definition": "Maximum daily sector CSAD observed across the 11 GICS sectors on date t.",
+        "mean_abs_shap": 0.032719
+      },
+      {
+        "feature": "sector_csad_std",
+        "definition": "Cross-sector sample standard deviation of daily sector CSAD on date t.",
+        "mean_abs_shap": 0.026633
+      },
+      {
+        "feature": "rolling_vol_20d",
+        "definition": "Causal 20-trading-day rolling sample standard deviation of Rm(t) (min_periods=20).",
+        "mean_abs_shap": 0.017499
+      }
+    ]
+  }
+}

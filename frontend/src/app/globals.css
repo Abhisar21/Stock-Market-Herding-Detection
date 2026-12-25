@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme inline {
+  --color-hbd-dark: #04101c;
+  --color-hbd-card: #0b1626;
+  --color-hbd-border: #1e293b;
+  --color-hbd-indigo: #5033e0;
+  --color-hbd-red: #ef4444;
+  --color-hbd-amber: #f59e0b;
+  --color-hbd-green: #22c55e;
+  --color-hbd-cyan: #38bdf8;
+}
+
+:root {
+  --background: #04101c;
+  --foreground: #f8fafc;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  --font-sans: 'Inter', Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+}
+
+/* Custom sleek dark-mode scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #080d19;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #334155;
+}
+
+.glass-panel {
+  background-color: rgba(11, 22, 38, 0.75);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(30, 41, 59, 0.8);
+}
+
+.glass-topbar {
+  background: linear-gradient(180deg, rgba(4,16,28,0.95) 0%, rgba(4,16,28,0.85) 100%);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
